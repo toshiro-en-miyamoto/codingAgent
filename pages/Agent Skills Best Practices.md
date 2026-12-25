@@ -1,0 +1,24 @@
+id:: 6b29b322-34a8-443c-a1b3-8c4fd5dfca67
+
+- ## Preface
+  - [Agent Skills Best Practices](https://agentskills.io/skill-creation/best-practices)
+- ## Start from Real Expertise
+  - Extract from a hands-on task
+  - Synthesize from existing project artifacts
+- ## Refine with Real Execution
+- ## Spending Context Wisely
+  - Add what the agent lacks, omit what it knows
+  - Design coherent units
+  - Aim for moderate detail
+  - Structure large skills with progressive disclosure
+- ## Calibrating Control
+  - Match specificity to fragility
+  - Provide defaults, not menus
+  - Favor procedures over declarations
+- ## [[Patterns for Effective Instructions]]
+  - Gotchas sections
+  - Templates for output format
+  - Checklists for multi-step workflows
+  - Validation loops
+  - Plan-validate-execute
+  - Bundling reusable scripts
